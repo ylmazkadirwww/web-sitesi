@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Excel Profesyoneli</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <div class="logo">Excel Uzmanı</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="index.html#urunler">Excel Şablonları</a></li>
+                <li><a href="hakkinda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-content" style="padding: 60px 20px; max-width: 600px; margin: 0 auto;">
+        <h2>Bize Ulaşın</h2>
+        <p>Ürünlerimiz hakkında sorularınız mı var? Özel şablon talepleriniz mi var? Aşağıdaki formu kullanarak bize yazın, en kısa sürede size geri dönüş yapacağız.</p>
+
+        <form action="https://formspree.io/f/xyyavvvw" method="POST" class="contact-form">
+            
+            <label for="name">Adınız Soyadınız:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">E-Posta Adresiniz:</label>
+            <input type="email" id="email" name="_replyto" required>
+
+            <label for="subject">Konu:</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Mesajınız:</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit" class="cta-button">Gönder</button>
+        </form>
+
+        <div style="margin-top: 30px; text-align: center;">
+            <p><strong>Doğrudan E-posta:</strong> <a href="mailto:ylmazkadir111@gmail.com">ylmazkadir111@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Excel Uzmanı. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>

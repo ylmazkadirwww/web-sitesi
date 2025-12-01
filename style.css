@@ -1,0 +1,182 @@
+/* Genel Ayarlar ve Fontlar */
+body {
+    font-family: 'Arial', sans-serif; /* Sitenin ana yazı tipini belirler */
+    margin: 0; /* Sayfa kenarlarındaki gereksiz boşlukları kaldırır */
+    padding: 0;
+    background-color: #f4f7f6; /* Açık gri arka plan rengi */
+    color: #333; /* Metin rengi */
+    line-height: 1.6;
+}
+
+/* 1. Başlık (Header) ve Navigasyon (Menü) */
+header {
+    background-color: #2c3e50; /* Koyu mavi menü arka planı */
+    color: white;
+    padding: 15px 30px;
+    display: flex; /* İçindeki elemanları yan yana dizer */
+    justify-content: space-between; /* Logo ve menüyü iki yana yaslar */
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none; /* Listeleme işaretlerini (noktaları) kaldırır */
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s; /* Renk değişimini yumuşatır */
+}
+
+nav ul li a:hover {
+    background-color: #34495e; /* Fare üzerine gelince arka plan rengi */
+    border-radius: 4px;
+}
+
+/* 2. Ana Tanıtım Alanı (Hero Section) */
+.hero {
+    background-color: #3498db; /* Parlak mavi arka plan */
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #e74c3c; /* Kırmızı Satın Al butonu rengi */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #c0392b; /* Fare üzerine gelince koyulaşır */
+}
+
+/* 3. Ürünler Bölümü */
+.products {
+    text-align: center;
+    padding: 20px;
+}
+
+.products h2 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* Ürün Kartlarının Düzeni */
+.products {
+    display: flex;
+    justify-content: center; /* Kartları ortalar */
+    flex-wrap: wrap; /* Kartlar sığmazsa alt satıra geçmesini sağlar */
+    gap: 30px; /* Kartlar arasındaki boşluk */
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px; /* Kart genişliği */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Hafif gölge ekler */
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Fare üzerine gelince kartı hafifçe yukarı kaldırır */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-card h3 {
+    color: #3498db;
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+.price {
+    display: block;
+    font-size: 1.5em;
+    color: #27ae60; /* Yeşil fiyat rengi */
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.buy-button {
+    display: block;
+    background-color: #e67e22; /* Turuncu Satın Al butonu */
+    color: white;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #d35400;
+}
+
+/* 4. Alt Bilgi (Footer) */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* İletişim Formu Stilleri */
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    text-align: left;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Padding'in genişliğe dahil edilmesini sağlar */
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical; /* Sadece dikey olarak yeniden boyutlandırmaya izin verir */
+}
+
+.contact-form button.cta-button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
